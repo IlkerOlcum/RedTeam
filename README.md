@@ -1,3 +1,5 @@
+![RedTeam — project cover](assets/cover.jpg)
+
 
 ## Portfolio Highlight
 Check out my HTB machine write-ups for detailed attack paths and methodologies.
